@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Grade badge slide-in */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.grade-badge { animation: slideIn 0.25s ease-out forwards; }
+
+/* Danger pulsing border when risk > 85 */
+.danger-pulse { animation: pulseRed 1s ease-in-out infinite; }
+
+/* Brilliant move golden glow on portfolio */
+.brilliant-pulse { animation: brilliantPulse 0.8s ease-in-out 3; }
